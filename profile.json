@@ -6,7 +6,7 @@
     {
       "name": "SubVault",
       "repo": "https://github.com/Yanagi42/SubVault",
-      "demo": "https://yanagi42.github.io/SubVault/",
+      "demo": null,
       "stack": ["Rust", "SQLite"],
       "summary": "本地加密的订阅与账单凭证库。原始 PDF 和网页回执按内容哈希留存去重，随时可以导出带 SHA-256 校验的离线包。"
     },
@@ -16,6 +16,13 @@
       "demo": null,
       "stack": ["Rust", "Direct2D", "Python"],
       "summary": "严格只读、零联网的多 Agent Windows 本地 Token、费用与配额仪表盘。原生聚合 Antigravity、Claude Code、Codex CLI 与 Gemini CLI，用 Direct2D 绘出悬浮胶囊与详情面板，配套 `/statusline` 桥接和零依赖 CLI。"
+    },
+    {
+      "name": "daydial",
+      "repo": "https://github.com/Yanagi42/daydial",
+      "demo": null,
+      "stack": ["Rust", "Direct2D"],
+      "summary": "极轻原生 Windows 屏幕时间与专注复盘工具。基于 Rust 与 Direct2D 打造的零联网、零 SQLite 单文件桌面程序，托盘常驻仅约 2.3 MB 内存，支持全文检索、离线补录与区间复盘。"
     }
   ]
 }
