@@ -4,13 +4,6 @@
   "blog": null,
   "projects": [
     {
-      "name": "SubVault",
-      "repo": "https://github.com/Yanagi42/SubVault",
-      "demo": null,
-      "stack": ["Rust", "SQLite"],
-      "summary": "本地加密的订阅与账单凭证库。原始 PDF 和网页回执按内容哈希留存去重，随时可以导出带 SHA-256 校验的离线包。"
-    },
-    {
       "name": "gauge",
       "repo": "https://github.com/Yanagi42/gauge",
       "demo": null,
